@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tienda de Ordenadores</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <!-- BARRA DE NAVEGACIÓN -->
+  <header class="barra-superior">
+    <div class="contenedor barra-contenido">
+      <a href="index.html" class="logo">Tienda de Ordenadores</a>
+      <a href="carrito.html" class="btn btn-primario"> Carrito </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- CABECERA PRINCIPAL (HERO) -->
+    <section class="cabecera">
+      <div class="contenedor cabecera-contenido">
+        <h1>Catálogo de Equipos</h1>
+        <p>Ordenadores y portátiles seleccionados para estudiantes y profesionales.</p>
+        <div class="botones-cabecera">
+          <a href="#productos" class="btn btn-primario">Ver productos</a>
+          <a href="carrito.html" class="btn btn-secundario">Ver carrito</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ÁLBUM DE 3 PRODUCTOS -->
+    <section id="productos" class="album">
+      <div class="contenedor">
+        <div class="rejilla">
+
+          <!-- PRODUCTO 1 -->
+          <article class="tarjeta">
+            <div class="hueco-imagen">
+              <img src="https://m.media-amazon.com/images/I/71MT3FFUGiL.jpg" alt="Torre Gaming RTX">
+            </div>
+            <div class="tarjeta-cuerpo">
+              <h3>PC Gaming</h3>
+              <p>Intel i7, 32GB RAM, 1TB SSD NVMe y gráfica RTX 4070.</p>
+              <div class="tarjeta-pie">
+                <div class="grupo-botones">
+                  <button type="button" class="btn-mini btn-borde">Ver</button>
+                  <a href="carrito.html" class="btn-mini btn-primario">Añadir al carrito</a>
+                </div>
+                <span class="precio">1.500 €</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- PRODUCTO 2 -->
+          <article class="tarjeta">
+            <div class="hueco-imagen">
+              <!-- Sustituye este src por la URL de Google del portátil -->
+              <img src="https://i.blogs.es/2f53f7/15/650_1200.jpeg" alt="Portátil Dev 14">
+            </div>
+            <div class="tarjeta-cuerpo">
+              <h3>Portátil Gaming</h3>
+              <p>Ryzen 7, 16GB RAM, 512GB SSD. Ligero y con 12h de batería.</p>
+              <div class="tarjeta-pie">
+                <div class="grupo-botones">
+                  <button type="button" class="btn-mini btn-borde">Ver</button>
+                  <a href="carrito.html" class="btn-mini btn-primario">Añadir al carrito</a>
+                </div>
+                <span class="precio">900 €</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- PRODUCTO 3 -->
+          <article class="tarjeta">
+            <div class="hueco-imagen">
+              <!-- Sustituye este src por la URL de Google de la estación de trabajo -->
+              <img src="https://image.made-in-china.com/202f0j00zuLGhMCnbDrO/High-Quality-ATX-Home-Office-Desktop-Computer-Case-with-Vertical-Texture-Drawing-Design.jpg" alt="Estación de Trabajo">
+            </div>
+            <div class="tarjeta-cuerpo">
+              <h3>Torre de Oficina</h3>
+              <p>Intel i9, 64GB RAM y 2TB SSD para edición y virtualización.</p>
+              <div class="tarjeta-pie">
+                <div class="grupo-botones">
+                  <button type="button" class="btn-mini btn-borde">Ver</button>
+                  <a href="carrito.html" class="btn-mini btn-primario">Añadir al carrito</a>
+                </div>
+                <span class="precio">550 €</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- PIE DE PÁGINA -->
+  <footer class="pie-pagina">
+    <div class="contenedor pie-contenido">
+      <p>© 2026 - Tienda de Informática</p>
+      <a href="#">Volver arriba ↑</a>
+    </div>
+  </footer>
+
+</body>
+</html>

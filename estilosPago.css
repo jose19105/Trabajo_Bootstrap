@@ -1,0 +1,188 @@
+/* Estructura en 2 columnas: 2 partes para el formulario y 1 parte para el resumen */
+.pago-rejilla {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+/* Cajas blancas con el mismo borde y sombra que las tarjetas de index.html */
+.pago-caja,
+.resumen-lateral {
+  background-color: #ffffff;
+  border: 1px solid #dee2e6;
+  border-radius: 8px;
+  padding: 25px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08);
+}
+
+.titulo-seccion {
+  font-size: 1.25rem;
+  margin-bottom: 18px;
+  color: #212529;
+}
+
+.sin-margen {
+  margin-bottom: 0;
+}
+
+/* Filas de campos en paralelo */
+.fila-dos {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.fila-tres {
+  display: grid;
+  grid-template-columns: 2fr 2fr 1fr;
+  gap: 15px;
+}
+
+/* Campos de texto y selectores */
+.campo {
+  margin-bottom: 15px;
+}
+
+.campo label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 0.9rem;
+  font-weight: bold;
+  color: #212529;
+}
+
+.campo input,
+.campo select {
+  width: 100%;
+  padding: 9px 12px;
+  border: 1px solid #ced4da;
+  border-radius: 5px;
+  font-size: 0.95rem;
+  font-family: inherit;
+  background-color: #ffffff;
+}
+
+.campo input:focus,
+.campo select:focus {
+  outline: none;
+  border-color: #0d6efd;
+}
+
+/* Input con prefijo @ (típico de Bootstrap Checkout) */
+.grupo-input {
+  display: flex;
+}
+
+.prefijo {
+  padding: 9px 12px;
+  background-color: #e9ecef;
+  border: 1px solid #ced4da;
+  border-right: none;
+  border-radius: 5px 0 0 5px;
+  color: #495057;
+}
+
+.grupo-input input {
+  border-radius: 0 5px 5px 0;
+}
+
+/* Checkboxes y Radios */
+.campo-check {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+  font-size: 0.92rem;
+}
+
+.grupo-radios {
+  margin-bottom: 18px;
+}
+
+.separador {
+  border: 0;
+  border-top: 1px solid #dee2e6;
+  margin: 22px 0;
+}
+
+.btn-ancho {
+  width: 100%;
+  text-align: center;
+  font-size: 1rem;
+  padding: 12px;
+}
+
+/* Columna derecha: Resumen de productos */
+.resumen-cabecera {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.insignia {
+  background-color: #6c757d;
+  color: #ffffff;
+  font-size: 0.85rem;
+  font-weight: bold;
+  padding: 3px 10px;
+  border-radius: 12px;
+}
+
+.lista-resumen {
+  list-style: none;
+  border: 1px solid #dee2e6;
+  border-radius: 6px;
+  margin-bottom: 15px;
+  overflow: hidden;
+}
+
+.item-resumen {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 15px;
+  border-bottom: 1px solid #dee2e6;
+  font-size: 0.92rem;
+}
+
+.item-resumen:last-child {
+  border-bottom: none;
+}
+
+.item-promo {
+  background-color: #f8f9fa;
+  color: #198754;
+}
+
+.item-promo p {
+  font-size: 0.8rem;
+}
+
+.item-total {
+  background-color: #f8f9fa;
+  font-weight: bold;
+}
+
+.caja-promo {
+  display: flex;
+  gap: 8px;
+}
+
+.caja-promo input {
+  flex: 1;
+  padding: 7px 10px;
+  border: 1px solid #ced4da;
+  border-radius: 4px;
+  font-size: 0.9rem;
+}
+
+/* Adaptación a móvil / tablet */
+@media (max-width: 768px) {
+  .pago-rejilla,
+  .fila-dos,
+  .fila-tres {
+    grid-template-columns: 1fr;
+  }
+}

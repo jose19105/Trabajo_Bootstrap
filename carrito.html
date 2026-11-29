@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tienda de Ordenadores</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <!-- BARRA DE NAVEGACIÓN -->
+  <header class="barra-superior">
+    <div class="contenedor barra-contenido">
+      <a href="index.html" class="logo">Tienda de Ordenadores</a>
+      <a href="index.html" class="btn btn-secundario">← Seguir comprando</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- CABECERA DEL CARRITO -->
+    <section class="cabecera cabecera-corta">
+      <div class="contenedor cabecera-contenido">
+        <h1>Tu Carrito de Compra</h1>
+        <p>Revisa los artículos seleccionados antes de finalizar tu pedido.</p>
+      </div>
+    </section>
+
+    <!-- LISTADO DE ARTÍCULOS Y RESUMEN -->
+    <section class="album">
+      <div class="contenedor">
+        <div class="carrito-caja">
+
+          <table class="tabla-carrito">
+            <thead>
+              <tr>
+                <th>Producto</th>
+                <th>Precio</th>
+                <th>Cantidad</th>
+                <th>Subtotal</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  <strong>PC Gaming</strong><br>
+                  <span class="texto-suave">Intel i7, 32GB RAM, 1TB SSD</span>
+                </td>
+                <td>1.500 €</td>
+                <td>1</td>
+                <td class="precio">1.500 €</td>
+              </tr>
+              <tr>
+                <td>
+                  <strong>Portátil Gaming</strong><br>
+                  <span class="texto-suave">Ryzen 7, 16GB RAM, 512GB SSD</span>
+                </td>
+                <td>900 €</td>
+                <td>2</td>
+                <td class="precio">900 €</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <div class="carrito-resumen">
+            <p class="total-texto">Total a pagar: <span class="precio">3.300 €</span></p>
+            <div class="grupo-botones">
+              <a href="index.html" class="btn btn-secundario">Volver al catálogo</a>
+              <a href="pago.html" class="btn btn-primario">Finalizar compra</a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- PIE DE PÁGINA -->
+  <footer class="pie-pagina">
+    <div class="contenedor pie-contenido">
+      <p>© 2026 - Tienda de Informática</p>
+      <a href="index.html">Inicio</a>
+    </div>
+  </footer>
+
+</body>
+</html>
+
