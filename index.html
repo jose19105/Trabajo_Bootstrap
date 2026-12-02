@@ -4,100 +4,95 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Tienda de Ordenadores</title>
+  <!-- Enlace a la hoja de estilos principal -->
   <link rel="stylesheet" href="estilos.css">
 </head>
 <body>
 
-  <!-- BARRA DE NAVEGACIÓN -->
-  <header class="barra-superior">
-    <div class="contenedor barra-contenido">
-      <a href="index.html" class="logo">Tienda de Ordenadores</a>
-      <a href="carrito.html" class="btn btn-primario"> Carrito </a>
+  <!-- Barra superior de navegación -->
+  <header class="barra">
+    <div class="marco fila-entre">
+      <a href="index.html" class="marca">Tienda de Ordenadores</a>
+      <a href="carrito.html" class="boton boton-azul">Carrito</a>
     </div>
   </header>
 
   <main>
-    <!-- CABECERA PRINCIPAL (HERO) -->
-    <section class="cabecera">
-      <div class="contenedor cabecera-contenido">
+    <!-- Título y presentación de la tienda -->
+    <section class="portada">
+      <div class="marco estrecho">
         <h1>Catálogo de Equipos</h1>
         <p>Ordenadores y portátiles seleccionados para estudiantes y profesionales.</p>
-        <div class="botones-cabecera">
-          <a href="#productos" class="btn btn-primario">Ver productos</a>
-          <a href="carrito.html" class="btn btn-secundario">Ver carrito</a>
-        </div>
+        <a href="#productos" class="boton boton-azul">Ver productos</a>
+        <a href="carrito.html" class="boton boton-gris">Ver carrito</a>
       </div>
     </section>
 
-    <!-- ÁLBUM DE 3 PRODUCTOS -->
-    <section id="productos" class="album">
-      <div class="contenedor">
-        <div class="rejilla">
+    <!-- Rejilla con los 3 productos -->
+    <section id="productos" class="zona-gris">
+      <div class="marco rejilla-tres">
 
-          <!-- PRODUCTO 1 -->
-          <article class="tarjeta">
-            <div class="hueco-imagen">
-              <img src="https://m.media-amazon.com/images/I/71MT3FFUGiL.jpg" alt="Torre Gaming RTX">
-            </div>
-            <div class="tarjeta-cuerpo">
-              <h3>PC Gaming</h3>
-              <p>Intel i7, 32GB RAM, 1TB SSD NVMe y gráfica RTX 4070.</p>
-              <div class="tarjeta-pie">
-                <div class="grupo-botones">
-                  <button type="button" class="btn-mini btn-borde">Ver</button>
-                  <a href="carrito.html" class="btn-mini btn-primario">Añadir al carrito</a>
-                </div>
-                <span class="precio">1.500 €</span>
+        <!-- Producto 1 -->
+        <article class="tarjeta">
+          <div class="imagen-caja">
+            <img src="https://m.media-amazon.com/images/I/71MT3FFUGiL.jpg" alt="Torre Gaming RTX">
+          </div>
+          <div class="tarjeta-cuerpo">
+            <h3>Torre Gaming RTX</h3>
+            <p>Intel i7, 32GB RAM, 1TB SSD NVMe y gráfica RTX 4070.</p>
+            <div class="fila-entre">
+              <div class="grupo-botones">
+                <button type="button" class="boton-pequeno boton-borde">Ver</button>
+                <a href="carrito.html" class="boton-pequeno boton-azul">Añadir al carrito</a>
               </div>
+              <span class="precio">1.399 €</span>
             </div>
-          </article>
+          </div>
+        </article>
 
-          <!-- PRODUCTO 2 -->
-          <article class="tarjeta">
-            <div class="hueco-imagen">
-              <!-- Sustituye este src por la URL de Google del portátil -->
-              <img src="https://i.blogs.es/2f53f7/15/650_1200.jpeg" alt="Portátil Dev 14">
-            </div>
-            <div class="tarjeta-cuerpo">
-              <h3>Portátil Gaming</h3>
-              <p>Ryzen 7, 16GB RAM, 512GB SSD. Ligero y con 12h de batería.</p>
-              <div class="tarjeta-pie">
-                <div class="grupo-botones">
-                  <button type="button" class="btn-mini btn-borde">Ver</button>
-                  <a href="carrito.html" class="btn-mini btn-primario">Añadir al carrito</a>
-                </div>
-                <span class="precio">900 €</span>
+        <!-- Producto 2 -->
+        <article class="tarjeta">
+          <div class="imagen-caja">
+            <img src="imagenes/portatil-dev.jpg" alt="Portátil Dev 14">
+          </div>
+          <div class="tarjeta-cuerpo">
+            <h3>Portátil Dev 14"</h3>
+            <p>Ryzen 7, 16GB RAM, 512GB SSD. Ligero y con 12h de batería.</p>
+            <div class="fila-entre">
+              <div class="grupo-botones">
+                <button type="button" class="boton-pequeno boton-borde">Ver</button>
+                <a href="carrito.html" class="boton-pequeno boton-azul">Añadir al carrito</a>
               </div>
+              <span class="precio">849 €</span>
             </div>
-          </article>
+          </div>
+        </article>
 
-          <!-- PRODUCTO 3 -->
-          <article class="tarjeta">
-            <div class="hueco-imagen">
-              <!-- Sustituye este src por la URL de Google de la estación de trabajo -->
-              <img src="https://image.made-in-china.com/202f0j00zuLGhMCnbDrO/High-Quality-ATX-Home-Office-Desktop-Computer-Case-with-Vertical-Texture-Drawing-Design.jpg" alt="Estación de Trabajo">
-            </div>
-            <div class="tarjeta-cuerpo">
-              <h3>Torre de Oficina</h3>
-              <p>Intel i9, 64GB RAM y 2TB SSD para edición y virtualización.</p>
-              <div class="tarjeta-pie">
-                <div class="grupo-botones">
-                  <button type="button" class="btn-mini btn-borde">Ver</button>
-                  <a href="carrito.html" class="btn-mini btn-primario">Añadir al carrito</a>
-                </div>
-                <span class="precio">550 €</span>
+        <!-- Producto 3 -->
+        <article class="tarjeta">
+          <div class="imagen-caja">
+            <img src="imagenes/workstation.jpg" alt="Estación de Trabajo">
+          </div>
+          <div class="tarjeta-cuerpo">
+            <h3>Estación de Trabajo</h3>
+            <p>Intel i9, 64GB RAM y 2TB SSD para edición y virtualización.</p>
+            <div class="fila-entre">
+              <div class="grupo-botones">
+                <button type="button" class="boton-pequeno boton-borde">Ver</button>
+                <a href="carrito.html" class="boton-pequeno boton-azul">Añadir al carrito</a>
               </div>
+              <span class="precio">2.150 €</span>
             </div>
-          </article>
+          </div>
+        </article>
 
-        </div>
       </div>
     </section>
   </main>
 
-  <!-- PIE DE PÁGINA -->
-  <footer class="pie-pagina">
-    <div class="contenedor pie-contenido">
+  <!-- Pie de página -->
+  <footer class="pie">
+    <div class="marco fila-entre">
       <p>© 2026 - Tienda de Informática</p>
       <a href="#">Volver arriba ↑</a>
     </div>
