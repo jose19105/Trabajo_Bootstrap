@@ -3,34 +3,36 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Tienda de Ordenadores</title>
+  <title>Carrito - Tienda de Ordenadores</title>
+  <!-- Enlace a la hoja de estilos principal -->
   <link rel="stylesheet" href="estilos.css">
 </head>
 <body>
 
-  <!-- BARRA DE NAVEGACIÓN -->
-  <header class="barra-superior">
-    <div class="contenedor barra-contenido">
-      <a href="index.html" class="logo">Tienda de Ordenadores</a>
-      <a href="index.html" class="btn btn-secundario">← Seguir comprando</a>
+  <!-- Barra superior de navegación -->
+  <header class="barra">
+    <div class="marco fila-entre">
+      <a href="index.html" class="marca">Tienda de Ordenadores</a>
+      <a href="index.html" class="boton boton-gris">← Seguir comprando</a>
     </div>
   </header>
 
   <main>
-    <!-- CABECERA DEL CARRITO -->
-    <section class="cabecera cabecera-corta">
-      <div class="contenedor cabecera-contenido">
+    <!-- Encabezado de la página del carrito -->
+    <section class="portada portada-corta">
+      <div class="marco estrecho">
         <h1>Tu Carrito de Compra</h1>
         <p>Revisa los artículos seleccionados antes de finalizar tu pedido.</p>
       </div>
     </section>
 
-    <!-- LISTADO DE ARTÍCULOS Y RESUMEN -->
-    <section class="album">
-      <div class="contenedor">
-        <div class="carrito-caja">
+    <!-- Tabla de artículos y total -->
+    <section class="zona-gris">
+      <div class="marco">
+        <div class="tarjeta tarjeta-cuerpo">
 
-          <table class="tabla-carrito">
+          <!-- Listado de productos elegidos -->
+          <table class="tabla">
             <thead>
               <tr>
                 <th>Producto</th>
@@ -42,30 +44,31 @@
             <tbody>
               <tr>
                 <td>
-                  <strong>PC Gaming</strong><br>
+                  <strong>Torre Gaming RTX</strong><br>
                   <span class="texto-suave">Intel i7, 32GB RAM, 1TB SSD</span>
                 </td>
-                <td>1.500 €</td>
+                <td>1.399 €</td>
                 <td>1</td>
-                <td class="precio">1.500 €</td>
+                <td class="precio">1.399 €</td>
               </tr>
               <tr>
                 <td>
-                  <strong>Portátil Gaming</strong><br>
+                  <strong>Portátil Dev 14"</strong><br>
                   <span class="texto-suave">Ryzen 7, 16GB RAM, 512GB SSD</span>
                 </td>
-                <td>900 €</td>
-                <td>2</td>
-                <td class="precio">900 €</td>
+                <td>849 €</td>
+                <td>1</td>
+                <td class="precio">849 €</td>
               </tr>
             </tbody>
           </table>
 
-          <div class="carrito-resumen">
-            <p class="total-texto">Total a pagar: <span class="precio">3.300 €</span></p>
+          <!-- Total y botones para volver o ir al pago -->
+          <div class="fila-entre">
+            <p class="total">Total a pagar: <span class="precio">2.248 €</span></p>
             <div class="grupo-botones">
-              <a href="index.html" class="btn btn-secundario">Volver al catálogo</a>
-              <a href="pago.html" class="btn btn-primario">Finalizar compra</a>
+              <a href="index.html" class="boton boton-gris">Volver al catálogo</a>
+              <a href="pago.html" class="boton boton-azul">Finalizar compra</a>
             </div>
           </div>
 
@@ -74,9 +77,9 @@
     </section>
   </main>
 
-  <!-- PIE DE PÁGINA -->
-  <footer class="pie-pagina">
-    <div class="contenedor pie-contenido">
+  <!-- Pie de página -->
+  <footer class="pie">
+    <div class="marco fila-entre">
       <p>© 2026 - Tienda de Informática</p>
       <a href="index.html">Inicio</a>
     </div>
@@ -84,4 +87,3 @@
 
 </body>
 </html>
-
