@@ -3,213 +3,177 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Tienda de Ordenadores</title>
-  <!-- Enlazamos primero los estilos generales de la tienda y luego los propios del pago -->
+  <title>Pago - Tienda de Ordenadores</title>
+  <!-- Estilos generales y estilos propios del pago -->
   <link rel="stylesheet" href="estilos.css">
-  <link rel="stylesheet" href="estilosPago.css">
+  <link rel="stylesheet" href="pago.css">
 </head>
 <body>
 
-  <!-- BARRA DE NAVEGACIÓN -->
-  <header class="barra-superior">
-    <div class="contenedor barra-contenido">
-      <a href="index.html" class="logo">Tienda de Ordenadores</a>
-      <a href="carrito.html" class="btn btn-secundario">← Volver al carrito</a>
+  <!-- Barra superior de navegación -->
+  <header class="barra">
+    <div class="marco fila-entre">
+      <a href="index.html" class="marca">Tienda de Ordenadores</a>
+      <a href="carrito.html" class="boton boton-gris">← Volver al carrito</a>
     </div>
   </header>
 
   <main>
-    <!-- CABECERA -->
-    <section class="cabecera cabecera-corta">
-      <div class="contenedor cabecera-contenido">
+    <!-- Encabezado del formulario de pago -->
+    <section class="portada portada-corta">
+      <div class="marco estrecho">
         <h1>Formulario de Pago</h1>
         <p>Completa tus datos de envío y pago para finalizar tu pedido.</p>
       </div>
     </section>
 
-    <!-- CONTENIDO PRINCIPAL (ESTRUCTURA CHECKOUT BOOTSTRAP 4.4 ADAPTADA) -->
-    <section class="album">
-      <div class="contenedor">
-        <div class="pago-rejilla">
+    <!-- Dos columnas: formulario a la izquierda y resumen a la derecha -->
+    <section class="zona-gris">
+      <div class="marco rejilla-pago">
 
-          <!-- COLUMNA IZQUIERDA: FORMULARIO DE ENVÍO Y PAGO -->
-          <div class="pago-caja">
-            <h2 class="titulo-seccion">Dirección de envío</h2>
-
-            <form action="#">
-              <div class="fila-dos">
-                <div class="campo">
-                  <label for="nombre">Nombre</label>
-                  <input type="text" id="nombre" placeholder="Ej. Ana">
-                </div>
-                <div class="campo">
-                  <label for="apellidos">Apellidos</label>
-                  <input type="text" id="apellidos" placeholder="Ej. García López">
-                </div>
-              </div>
-
+        <!-- Datos de envío y pago -->
+        <div class="tarjeta tarjeta-cuerpo">
+          <h2>Dirección de envío</h2>
+          <form action="#">
+            <div class="dos-columnas">
               <div class="campo">
-                <label for="usuario">Nombre de usuario</label>
-                <div class="grupo-input">
-                  <span class="prefijo">@</span>
-                  <input type="text" id="usuario" placeholder="usuario_daw">
-                </div>
+                <label for="nombre">Nombre</label>
+                <input id="nombre" type="text" placeholder="Ana">
               </div>
-
               <div class="campo">
-                <label for="email">Correo electrónico <span class="texto-suave">(Opcional)</span></label>
-                <input type="email" id="email" placeholder="tu@correo.com">
+                <label for="apellidos">Apellidos</label>
+                <input id="apellidos" type="text" placeholder="García López">
               </div>
-
-              <div class="campo">
-                <label for="direccion">Dirección</label>
-                <input type="text" id="direccion" placeholder="Calle Mayor, 15, 2º B">
-              </div>
-
-              <div class="fila-tres">
-                <div class="campo">
-                  <label for="pais">País</label>
-                  <select id="pais">
-                    <option value="">Elegir...</option>
-                    <option selected>España</option>
-                    <option>Portugal</option>
-                    <option>Francia</option>
-                  </select>
-                </div>
-                <div class="campo">
-                  <label for="provincia">Provincia</label>
-                  <select id="provincia">
-                    <option value="">Elegir...</option>
-                    <option selected>Madrid</option>
-                    <option>Barcelona</option>
-                    <option>Cádiz</option>
-                    <option>Sevilla</option>
-                  </select>
-                </div>
-                <div class="campo">
-                  <label for="cp">Código Postal</label>
-                  <input type="text" id="cp" placeholder="28001">
-                </div>
-              </div>
-
-              <hr class="separador">
-
-              <div class="campo-check">
-                <input type="checkbox" id="misma-direccion" checked>
-                <label for="misma-direccion">La dirección de envío es la misma que mi dirección de facturación</label>
-              </div>
-              <div class="campo-check">
-                <input type="checkbox" id="guardar-datos">
-                <label for="guardar-datos">Guardar esta información para la próxima compra</label>
-              </div>
-
-              <hr class="separador">
-
-              <h2 class="titulo-seccion">Método de pago</h2>
-
-              <div class="grupo-radios">
-                <div class="campo-check">
-                  <input type="radio" name="metodo-pago" id="credito" checked>
-                  <label for="credito">Tarjeta de crédito</label>
-                </div>
-                <div class="campo-check">
-                  <input type="radio" name="metodo-pago" id="debito">
-                  <label for="debito">Tarjeta de débito</label>
-                </div>
-                <div class="campo-check">
-                  <input type="radio" name="metodo-pago" id="paypal">
-                  <label for="paypal">PayPal</label>
-                </div>
-              </div>
-
-              <div class="fila-dos">
-                <div class="campo">
-                  <label for="titular">Nombre en la tarjeta</label>
-                  <input type="text" id="titular">
-                  <small class="texto-suave">Nombre completo tal como figura en la tarjeta</small>
-                </div>
-                <div class="campo">
-                  <label for="num-tarjeta">Número de tarjeta</label>
-                  <input type="text" id="num-tarjeta" placeholder="0000 0000 0000 0000">
-                </div>
-              </div>
-
-              <div class="fila-dos">
-                <div class="campo">
-                  <label for="caducidad">Fecha de caducidad</label>
-                  <input type="text" id="caducidad" placeholder="MM/AA">
-                </div>
-                <div class="campo">
-                  <label for="cvv">CVV</label>
-                  <input type="text" id="cvv" placeholder="123">
-                </div>
-              </div>
-
-              <hr class="separador">
-
-              <button type="submit" class="btn btn-primario btn-ancho">Confirmar y pagar pedido</button>
-            </form>
-          </div>
-
-          <!-- COLUMNA DERECHA: RESUMEN DEL CARRITO (CHECKOUT BOOTSTRAP 4.4) -->
-          <aside class="resumen-lateral">
-            <div class="resumen-cabecera">
-              <h2 class="titulo-seccion sin-margen">Tu carrito</h2>
-              <span class="insignia">3</span>
             </div>
 
-            <ul class="lista-resumen">
-              <li class="item-resumen">
-                <div>
-                  <strong>PC Gaming</strong>
-                   <p class="texto-suave">Cantidad: 1</p>
-                  <p class="texto-suave">Intel i7, 32GB RAM, 1TB SSD</p>
-                </div>
-                <span>1.500 €</span>
-              </li>
-              <li class="item-resumen">
-                <div>
-                  <strong>Portátil Gaming</strong>
-                  <p class="texto-suave">Cantidad: 2</p>
-                  <p class="texto-suave">Ryzen 7, 16GB RAM, 512GB SSD</p>
-                </div>
-                <span>1.800 €</span>
-              </li>
-              <li class="item-resumen item-total">
-                <span>SubTotal</span>
-                <p class="texto-suave">Cantidad: 3</p>
-                <strong class="precio">3.300 €</strong>
-              </li>
-              <li class="item-resumen item-promo">
-                <div>
-                  <strong>Código promocional</strong>
-                  <p>ESTUDIANTE</p>
-                </div>
-                <span>-50 €</span>
-              </li>
-              <li class="item-resumen item-total">
-                <span>Total (EUR)</span>
-                <p class="texto-suave">Cantidad: 3</p>
-                <strong class="precio">3.250 €</strong>
-              </li>
-            </ul>
+            <div class="campo">
+              <label for="usuario">Usuario</label>
+              <div class="grupo-entrada">
+                <span class="arroba">@</span>
+                <input id="usuario" type="text" placeholder="usuario_daw">
+              </div>
+            </div>
 
-            <form class="caja-promo" action="#">
-              <input type="text" placeholder="Código promocional">
-              <button type="button" class="btn-mini btn-secundario">Canjear</button>
-            </form>
-          </aside>
+            <div class="campo">
+              <label for="email">Correo (Opcional)</label>
+              <input id="email" type="email" placeholder="tu@correo.com">
+            </div>
 
+            <div class="campo">
+              <label for="dir">Dirección</label>
+              <input id="dir" type="text" placeholder="Calle Mayor, 15">
+            </div>
+
+            <div class="tres-columnas">
+              <div class="campo">
+                <label for="pais">País</label>
+                <select id="pais">
+                  <option selected>España</option>
+                  <option>Portugal</option>
+                </select>
+              </div>
+              <div class="campo">
+                <label for="prov">Provincia</label>
+                <select id="prov">
+                  <option selected>Sevilla</option>
+                  <option>Madrid</option>
+                </select>
+              </div>
+              <div class="campo">
+                <label for="cp">C.P.</label>
+                <input id="cp" type="text" placeholder="41001">
+              </div>
+            </div>
+
+            <hr class="separador">
+
+            <label class="casilla"><input type="checkbox" checked> Misma dirección de facturación</label>
+            <label class="casilla"><input type="checkbox"> Guardar datos para próxima compra</label>
+
+            <hr class="separador">
+
+            <!-- Selección de método de pago -->
+            <h2>Método de pago</h2>
+            <label class="casilla"><input type="radio" name="pago" checked> Tarjeta de crédito</label>
+            <label class="casilla"><input type="radio" name="pago"> Tarjeta de débito</label>
+            <label class="casilla"><input type="radio" name="pago"> PayPal</label>
+
+            <div class="dos-columnas">
+              <div class="campo">
+                <label for="titular">Nombre en la tarjeta</label>
+                <input id="titular" type="text">
+              </div>
+              <div class="campo">
+                <label for="tarjeta">Número de tarjeta</label>
+                <input id="tarjeta" type="text" placeholder="0000 0000 0000 0000">
+              </div>
+            </div>
+
+            <div class="dos-columnas">
+              <div class="campo">
+                <label for="cad">Caducidad</label>
+                <input id="cad" type="text" placeholder="MM/AA">
+              </div>
+              <div class="campo">
+                <label for="cvv">CVV</label>
+                <input id="cvv" type="text" placeholder="123">
+              </div>
+            </div>
+
+            <button type="submit" class="boton boton-azul ancho-total">Confirmar y pagar</button>
+          </form>
         </div>
+
+        <!-- Resumen lateral de productos y total -->
+        <aside class="tarjeta tarjeta-cuerpo">
+          <div class="fila-entre">
+            <h2>Tu carrito</h2>
+            <span class="etiqueta">2</span>
+          </div>
+
+          <ul class="resumen">
+            <li>
+              <div>
+                <strong>Torre Gaming RTX</strong>
+                <p class="texto-suave">Intel i7, 32GB RAM</p>
+              </div>
+              <span>1.399 €</span>
+            </li>
+            <li>
+              <div>
+                <strong>Portátil Dev 14"</strong>
+                <p class="texto-suave">Ryzen 7, 16GB RAM</p>
+              </div>
+              <span>849 €</span>
+            </li>
+            <li class="promocion">
+              <div>
+                <strong>Código promo</strong>
+                <p>DAW2026</p>
+              </div>
+              <span>-48 €</span>
+            </li>
+            <li class="fila-total">
+              <span>Total (EUR)</span>
+              <strong class="precio">2.200 €</strong>
+            </li>
+          </ul>
+
+          <form class="formulario-promo" action="#">
+            <input type="text" placeholder="Código promocional">
+            <button type="button" class="boton-pequeno boton-gris">Canjear</button>
+          </form>
+        </aside>
+
       </div>
     </section>
   </main>
 
-  <!-- PIE DE PÁGINA -->
-  <footer class="pie-pagina">
-    <div class="contenedor pie-contenido">
+  <!-- Pie de página -->
+  <footer class="pie">
+    <div class="marco fila-entre">
       <p>© 2026 - Tienda de Informática</p>
-      <a href="index.html">Volver al inicio</a>
+      <a href="index.html">Inicio</a>
     </div>
   </footer>
 
