@@ -1,188 +1,129 @@
-/* Estructura en 2 columnas: 2 partes para el formulario y 1 parte para el resumen */
-.pago-rejilla {
+/* Reparto en dos columnas del formulario y el resumen */
+.rejilla-pago {
   display: grid;
   grid-template-columns: 2fr 1fr;
-  gap: 24px;
+  gap: 22px;
   align-items: start;
 }
 
-/* Cajas blancas con el mismo borde y sombra que las tarjetas de index.html */
-.pago-caja,
-.resumen-lateral {
-  background-color: #ffffff;
-  border: 1px solid #dee2e6;
-  border-radius: 8px;
-  padding: 25px;
-  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08);
+h2 {
+  font-size: 1.2rem;
+  margin-bottom: 14px;
 }
 
-.titulo-seccion {
-  font-size: 1.25rem;
-  margin-bottom: 18px;
-  color: #212529;
-}
-
-.sin-margen {
-  margin-bottom: 0;
-}
-
-/* Filas de campos en paralelo */
-.fila-dos {
+/* Filas de dos y tres campos */
+.dos-columnas {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 15px;
+  gap: 14px;
 }
 
-.fila-tres {
+.tres-columnas {
   display: grid;
   grid-template-columns: 2fr 2fr 1fr;
-  gap: 15px;
+  gap: 14px;
 }
 
-/* Campos de texto y selectores */
+/* Campos de formulario */
 .campo {
-  margin-bottom: 15px;
+  margin-bottom: 14px;
 }
 
 .campo label {
   display: block;
-  margin-bottom: 6px;
   font-size: 0.9rem;
   font-weight: bold;
-  color: #212529;
+  margin-bottom: 5px;
 }
 
 .campo input,
-.campo select {
+.campo select,
+.formulario-promo input {
   width: 100%;
-  padding: 9px 12px;
+  padding: 9px 11px;
   border: 1px solid #ced4da;
   border-radius: 5px;
-  font-size: 0.95rem;
-  font-family: inherit;
-  background-color: #ffffff;
+  font: inherit;
 }
 
-.campo input:focus,
-.campo select:focus {
-  outline: none;
-  border-color: #0d6efd;
-}
-
-/* Input con prefijo @ (típico de Bootstrap Checkout) */
-.grupo-input {
+/* Campo de usuario con @ */
+.grupo-entrada {
   display: flex;
 }
 
-.prefijo {
-  padding: 9px 12px;
-  background-color: #e9ecef;
+.arroba {
+  padding: 9px 11px;
+  background: #e9ecef;
   border: 1px solid #ced4da;
-  border-right: none;
+  border-right: 0;
   border-radius: 5px 0 0 5px;
-  color: #495057;
 }
 
-.grupo-input input {
+.grupo-entrada input {
   border-radius: 0 5px 5px 0;
 }
 
-/* Checkboxes y Radios */
-.campo-check {
+/* Casillas, separadores y botón ancho */
+.casilla {
   display: flex;
   align-items: center;
   gap: 8px;
+  font-size: 0.9rem;
   margin-bottom: 10px;
-  font-size: 0.92rem;
-}
-
-.grupo-radios {
-  margin-bottom: 18px;
 }
 
 .separador {
   border: 0;
   border-top: 1px solid #dee2e6;
-  margin: 22px 0;
+  margin: 18px 0;
 }
 
-.btn-ancho {
+.ancho-total {
   width: 100%;
   text-align: center;
-  font-size: 1rem;
-  padding: 12px;
+  margin-top: 8px;
 }
 
-/* Columna derecha: Resumen de productos */
-.resumen-cabecera {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  margin-bottom: 15px;
-}
-
-.insignia {
-  background-color: #6c757d;
-  color: #ffffff;
-  font-size: 0.85rem;
-  font-weight: bold;
-  padding: 3px 10px;
+/* Resumen lateral y código promocional */
+.etiqueta {
+  background: #6c757d;
+  color: #fff;
+  padding: 2px 9px;
   border-radius: 12px;
+  font-size: 0.85rem;
 }
 
-.lista-resumen {
+.resumen {
   list-style: none;
   border: 1px solid #dee2e6;
   border-radius: 6px;
-  margin-bottom: 15px;
-  overflow: hidden;
+  margin: 14px 0;
 }
 
-.item-resumen {
+.resumen li {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 12px 15px;
+  padding: 12px;
   border-bottom: 1px solid #dee2e6;
-  font-size: 0.92rem;
-}
-
-.item-resumen:last-child {
-  border-bottom: none;
-}
-
-.item-promo {
-  background-color: #f8f9fa;
-  color: #198754;
-}
-
-.item-promo p {
-  font-size: 0.8rem;
-}
-
-.item-total {
-  background-color: #f8f9fa;
-  font-weight: bold;
-}
-
-.caja-promo {
-  display: flex;
-  gap: 8px;
-}
-
-.caja-promo input {
-  flex: 1;
-  padding: 7px 10px;
-  border: 1px solid #ced4da;
-  border-radius: 4px;
   font-size: 0.9rem;
 }
 
-/* Adaptación a móvil / tablet */
-@media (max-width: 768px) {
-  .pago-rejilla,
-  .fila-dos,
-  .fila-tres {
-    grid-template-columns: 1fr;
-  }
+.resumen li:last-child {
+  border-bottom: 0;
+}
+
+.promocion {
+  background: #f8f9fa;
+  color: #198754;
+}
+
+.fila-total {
+  background: #f8f9fa;
+  font-weight: bold;
+}
+
+.formulario-promo {
+  display: flex;
+  gap: 8px;
 }
